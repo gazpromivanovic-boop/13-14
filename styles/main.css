@@ -1,0 +1,145 @@
+@import url(../styles/animation.css);
+@import url(../styles/fonts.css);
+@import url(../styles/var.css);
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: Rosario-r, 'Inter', sans-serif;
+    background: var(--white);
+    line-height: 1.625rem;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+a {
+    text-decoration: none;
+    color: var(--ColorTextOne);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+.header-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header-panel{
+    border: 1px solid var(--ColorTextOne);
+    padding: 16px;
+    margin-top: 15px;
+    border-radius: var(--radius);
+    background: var(--white);
+    backdrop-filter: blur(15px);
+}
+
+.heaeder-item{
+    display: flex;
+    gap: 25px;
+}
+
+.heaeder-item .nav-item{
+    color: var(--ColorTextOne);
+    transition: 0.3s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.heaeder-item .nav-item :hover{
+    color: var(--accent);
+    transform: scale(2px);
+}
+
+
+.hello-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 155px;
+    padding: 50px;
+}
+
+.hello h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+}
+
+.hello p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto 24px;
+  color: #ccc;
+}
+
+.btn{
+    padding: 15px;
+    border: 0.2px solid var(--ColorTextOne);
+    border-radius: var(--radius);
+    color: var(--ColorTextOne);
+    background-color: white;
+}
+
+.btn:hover{
+    color: var(--accent);
+    transform: scale(2px);
+}
+
+.main-container{
+    margin-top: 155px;
+    background-color: var(--ColorTextOne);
+    color: var(--white);
+}
+
+.plus-container{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 15px;
+}
+
+.plus-container .hello{
+    padding: 15px;
+}
+
+.plus-item img{
+    width: 500px;
+    height: 300px;
+    border-radius: var(--radius);
+    border: 1px dashed rgba(255, 255, 255, 0.274);
+}
+
+.plus-item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.plus-item h2{
+    font-size: 24px;
+    margin: 15px;
+    border: 1px solid white;
+    border-radius: var(--radius);
+    padding: 15px;
+}
+.plus-item p{
+    font-size: 14px;
+}
+.english-container,.spain-container,.jinese-container{
+    max-width: 500px;   
+    border: 1px solid rgba(255, 255, 255, 0.27);
+    margin: 15px 15px 0 15px;
+    padding-bottom: 15px;
+    border-radius: var(--radius);
+}

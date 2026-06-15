@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Курсы</title>
+    <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+
+    <div class="header-top">
+        <div class="top-line">
+            <div class="top-line__left">
+                <a href="../index.html" class="logo">
+                    <img class="image-logo" src="../img/logo.png" alt="Логотип">
+                </a>
+            </div>
+            <div class="top-line__center">
+                <div class="top-menu">
+                    <ul>
+                        <li><a href="../index.html">Главная</a></li>
+                        <li><a href="service.html">Курсы</a></li>
+                        <li><a href="free.html">Бесплатный урок</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="courses-header">
+        <div class="container">
+            <h1>Наши курсы</h1>
+            <div class="courses-subtitle">Выберите язык для изучения</div>
+        </div>
+    </div>
+
+    <div class="courses-grid">
+        <div class="container-courses">
+            <div class="course-card">
+                <div class="course-image">
+                    <img src="../img/english.jpg" alt="Английский язык">
+                </div>
+                <div class="course-info">
+                    <h3>Английский язык</h3>
+                    <div class="course-desc">Курс для начинающих и продолжающих. Разговорная практика с носителями языка.</div>
+                    <div class="course-price">от 890 ₽ / занятие</div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image">
+                    <img src="../img/spain.jpg" alt="Испанский язык">
+                </div>
+                <div class="course-info">
+                    <h3>Испанский язык</h3>
+                    <div class="course-desc">Погружение в культуру и традиции испаноязычных стран. Быстрый результат.</div>
+                    <div class="course-price">от 890 ₽ / занятие</div>
+                </div>
+            </div>
+            <div class="course-card">
+                <div class="course-image">
+                    <img src="../img/jinese.jpg" alt="Китайский язык">
+                </div>
+                <div class="course-info">
+                    <h3>Китайский язык</h3>
+                    <div class="course-desc">Изучение иероглифики и тонов. Подготовка к международным экзаменам.</div>
+                    <div class="course-price">от 990 ₽ / занятие</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="calculator-section">
+        <div class="container">
+            <h2>Калькулятор стоимости курса</h2>
+            <div class="calculator">
+                <div class="calc-group">
+                    <label>Выберите курс</label>
+                    <select id="courseSelect">
+                        <option value="890">Английский язык</option>
+                        <option value="890">Испанский язык</option>
+                        <option value="990">Китайский язык</option>
+                    </select>
+                </div>
+                <div class="calc-group">
+                    <label>Выберите тариф</label>
+                    <select id="tariffSelect">
+                        <option value="1">Выгодный - дешевле, но без отмен и переносов</option>
+                        <option value="1.2">Комфортный - можно отменять уроки</option>
+                        <option value="1.5">Усиленный - избранные преподаватели и сопровождение методиста</option>
+                    </select>
+                </div>
+                <div class="calc-group">
+                    <label>Продолжительность занятия (минут)</label>
+                    <select id="durationSelect">
+                        <option value="30">30 минут</option>
+                        <option value="45" selected>45 минут</option>
+                        <option value="60">60 минут</option>
+                    </select>
+                </div>
+                <div class="calc-group">
+                    <label>Количество занятий</label>
+                    <input type="number" id="lessonsCount" value="8" min="1" max="100">
+                </div>
+                <div class="calc-result">
+                    <h3>Примерная стоимость</h3>
+                    <div class="total" id="totalPrice">0 ₽</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h4>Языковой портал</h4>
+                <div>Обучение иностранным языкам с 2010 года</div>
+            </div>
+            <div class="footer-contacts">
+                <h4>Контакты</h4>
+                <div>Адрес: г. Москва, ул. Ленина, д. 10</div>
+                <div>Телефон: +7 (495) 123-45-67</div>
+                <div>Email: info@langportal.ru</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

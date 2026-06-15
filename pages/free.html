@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Языковой портал | Бесплатный урок</title>
+    <link rel="stylesheet" href="../styles/main.css">
+</head>
+<body>
+
+    <div class="header-top">
+        <div class="top-line">
+            <div class="top-line__left">
+                <a href="../index.html" class="logo">
+                    <img class="image-logo" src="../img/logo.png" alt="Логотип">
+                </a>
+            </div>
+            <div class="top-line__center">
+                <div class="top-menu">
+                    <ul>
+                        <li><a href="../index.html">Главная</a></li>
+                        <li><a href="service.html">Курсы</a></li>
+                        <li><a href="free.html">Бесплатный урок</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="free-lesson">
+        <div class="container">
+            <div class="form-container">
+                <h1>Запись на бесплатный урок</h1>
+                <div class="form-subtitle">Заполните форму, и мы свяжемся с вами для подтверждения</div>
+
+                <div class="form-group">
+                    <label>ФИО</label>
+                    <input type="text" id="fullname" placeholder="Иванов Иван Иванович">
+                    <div class="error-message" id="nameError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label>Телефон</label>
+                    <input type="tel" id="phone" placeholder="+7(999)-999-99-99">
+                    <div class="error-message" id="phoneError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" id="email" placeholder="ivanov@example.ru">
+                    <div class="error-message" id="emailError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label>Выберите курс</label>
+                    <select id="course">
+                        <option value="english">Английский язык</option>
+                        <option value="spain">Испанский язык</option>
+                        <option value="jinese">Китайский язык</option>
+                    </select>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="agree">
+                    <label>Я согласен на обработку персональных данных</label>
+                </div>
+                <div class="error-message" id="agreeError"></div>
+
+                <div class="btn-submit" id="submitBtn">Записаться</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h4>Языковой портал</h4>
+                <div>Обучение иностранным языкам с 2010 года</div>
+            </div>
+            <div class="footer-contacts">
+                <h4>Контакты</h4>
+                <div>Адрес: г. Москва, ул. Ленина, д. 10</div>
+                <div>Телефон: +7 (495) 123-45-67</div>
+                <div>Email: info@langportal.ru</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
